@@ -1,0 +1,6 @@
+deploy:
+  file: deploy.sh
+  timeout: 1800
+ci:
+  allow_failures:
+    - "yarn-audit"
